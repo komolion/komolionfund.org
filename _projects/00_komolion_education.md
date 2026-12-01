@@ -8,6 +8,9 @@ photos:
     alt: Sponsored girl addressing visitors from a Baylor University Men's Choir service trip
   - src: /assets/images/projects/page_photos/komolion_education/child_lunch.jpg
     alt: A Komolion boy enjoying his lunch provided by our school lunch program
+video: https://www.youtube-nocookie.com/embed/RwkKANFG61Q?si=KIztgdB6zwhlL8H6&rel=0
+
+video-position: above
 ---
 
 We believe that education is the key to community empowerment. By providing education and exposure to external ideas, we hope to develop a Komolion full of leaders equipped to lead their community to a state of self-sustained prosperity.
