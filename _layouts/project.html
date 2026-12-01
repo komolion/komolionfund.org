@@ -13,9 +13,37 @@ layout: default
 </div>
 <div class='bg-light border-top border-primary border-5'>
   <div class='project-container container-xxl gx-5 py-5'>
+    {% if page.video and page.video-position == 'above' %}
+    <div class='featured-video ratio ratio-16x9 mb-4 border border-primary border-3'>
+      <iframe
+        width='560'
+        height='315'
+        src='{{ page.video }}'
+        title='YouTube video player'
+        frameborder='0'
+        allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
+        referrerpolicy='strict-origin-when-cross-origin'
+        allowfullscreen
+      ></iframe>
+    </div>
+    {% endif %}
     <div class='mb-4'>
       {{ content }}
     </div>
+    {% if page.video and page.video-position != 'above' %}
+    <div class='featured-video ratio ratio-16x9 mb-4 border border-primary border-3'>
+      <iframe
+        width='560'
+        height='315'
+        src='{{ page.video }}'
+        title='YouTube video player'
+        frameborder='0'
+        allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
+        referrerpolicy='strict-origin-when-cross-origin'
+        allowfullscreen
+      ></iframe>
+    </div>
+    {% endif %}
     {% for photo in page.photos %}
     <img class='project-body-image border border-primary border-3 rounded w-100 mb-4' src='{{ photo.src }}''
       alt='{{ photo.alt }}'/>

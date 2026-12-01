@@ -15,129 +15,138 @@ donations-title: All administrative costs (besides processing fees) are covered 
 projects-title: Projects & Partnerships
 
 video-title: Featured Video
-video-description: The winds of change are blowing in Komolion, a tiny village in East Pokot, Kenya. A non-governmental organization called Noonkera, supported by the Komolion Fund, has championed the cause of ending female genital mutilation once and for all in this community.
+video-description: Viola Kamarwa is Komolion's first college graduate. Hear her incredible story of resilience and overcoming hardship as she broke cultural cycles, obtained a coveted education, and became a representative for Komolion who is leading her community to change.
 ---
 
-<div class='jumbotron text-center'>
-  <div class='jumbotron-overlay h-100 w-100'>
-    <div class='container-xxl gx-5 align-content-center h-100'>
-      <h1 class='row justify-content-center display-4 fw-bold text-light'>
+<div class="jumbotron text-center">
+  <div class="jumbotron-overlay h-100 w-100">
+    <div class="container-xxl gx-5 align-content-center h-100">
+      <h1 class="row justify-content-center display-4 fw-bold text-light">
         {{ page.jumbotron-title | upcase }}
       </h1>
-      <div class='row justify-content-center d-none d-sm-flex'>
-        <hr class='border border-2 border-primary opacity-100 w-50'>
+      <div class="row justify-content-center d-none d-sm-flex">
+        <hr class="border border-2 border-primary opacity-100 w-50" />
       </div>
-      <h4 class='row justify-content-center text-light d-none d-sm-block'>
+      <h4 class="row justify-content-center text-light d-none d-sm-block">
         {{ page.jumbotron-subtitle }}
       </h4>
-      <div class='row justify-content-center mt-4'>
-        <a class='btn btn-primary btn-lg text-light col-auto' href='/give.html' role='button'>
+      <div class="row justify-content-center mt-4">
+        <a
+          class="btn btn-primary btn-lg text-light col-auto"
+          href="/give.html"
+          role="button"
+        >
           {{ page.jumbotron-give-button-text | upcase }}
         </a>
       </div>
     </div>
   </div>
 </div>
-<div class='text-center bg-light border-top border-primary border-5'>
-  <div class='container-xxl gx-5'>
-    <div class='row justify-content-center'>
-      <div class='col-12 col-md-10'>
-        <p class='row my-5 fs-3 fw-semibold lh-sm'>
-          {{ page.mission-title }}
-        </p>
-        <p class='row my-5 fs-5 ln-sm'>
-          {{ page.mission-content }}
-        </p>
+<div class="text-center bg-light border-top border-primary border-5">
+  <div class="container-xxl gx-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10">
+        <p class="row my-5 fs-3 fw-semibold lh-sm">{{ page.mission-title }}</p>
+        <p class="row my-5 fs-5 ln-sm">{{ page.mission-content }}</p>
       </div>
     </div>
   </div>
 </div>
-<div class='text-center bg-secondary'>
-  <div class='container-xxl gx-5'>
-    <div class='row justify-content-center'>
-      <p class='col-auto my-5 pb-1 fs-3 border-bottom border-primary border-2'>
+<div class="text-center bg-secondary">
+  <div class="container-xxl gx-5">
+    <div class="row justify-content-center">
+      <p class="col-auto my-5 pb-1 fs-3 border-bottom border-primary border-2">
         {{ page.core-values-title }}
       </p>
     </div>
-    <div class='row justify-content-center'>
+    <div class="row justify-content-center">
       {% for value in site.data.values %}
-      <div class='col-10 col-md-4 gx-5'>
-        <i class='row fa fa-3x fa-{{ value.icon }} text-primary mb-3'></i>
-        <p class='row d-block fw-semibold'>
-          {{ value.title }}
-        </p>
-        <p class='row mb-5 d-block'>
-          {{ value.content }}
-        </p>
+      <div class="col-10 col-md-4 gx-5">
+        <i class="row fa fa-3x fa-{{ value.icon }} text-primary mb-3"></i>
+        <p class="row d-block fw-semibold">{{ value.title }}</p>
+        <p class="row mb-5 d-block">{{ value.content }}</p>
       </div>
       {% endfor %}
     </div>
   </div>
 </div>
-<div class='text-center bg-primary'>
-  <div class='container-xxl gx-5 justify-content-center'>
-    <p class='text-center m-0 py-5 fs-4 text-light'>
+<div class="text-center bg-primary">
+  <div class="container-xxl gx-5 justify-content-center">
+    <p class="text-center m-0 py-5 fs-4 text-light">
       {{ page.donations-title }}
     </p>
   </div>
 </div>
-<div class='bg-light'>
-  <div class='container-xxl gx-5'>
-    <div class='row justify-content-center'>
-      <p class='col-auto my-5 pb-1 fs-3 border-bottom border-primary border-2'>
+<div class="bg-light">
+  <div class="container-xxl gx-5">
+    <div class="row justify-content-center">
+      <p class="col-auto my-5 pb-1 fs-3 border-bottom border-primary border-2">
         {{ page.projects-title }}
       </p>
     </div>
-    <div class='row justify-content-center'>
+    <div class="row justify-content-center">
       {% for project in site.projects %}
-      <div class='col-12 col-sm-6 col-md-4 col-lg-3'>
-        <a href='{{ project.url }}'>
-          <img class='our-projects-image border border-primary border-3 rounded w-100' src='{{ project.hero }}'/>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <a href="{{ project.url }}">
+          <img
+            class="our-projects-image border border-primary border-3 rounded w-100"
+            src="{{ project.hero }}"
+          />
         </a>
-        <p class='text-center mt-2 mb-5'>
-          {{ project.title }}
-        </p>
+        <p class="text-center mt-2 mb-5">{{ project.title }}</p>
       </div>
       {% endfor %}
     </div>
   </div>
 </div>
-<div class='bg-secondary'>
-  <div class='container-xxl gx-5'>
-    <div class='row'>
-      <div class='col-12 col-md-6'>
-        <div class='row justify-content-center text-center'>
-          <p class='col-auto mt-5 mb-4 pb-1 fs-3 border-bottom border-primary border-2'>
+<div class="bg-secondary">
+  <div class="container-xxl gx-5">
+    <div class="row">
+      <div class="col-12 col-md-6">
+        <div class="row justify-content-center text-center">
+          <p
+            class="col-auto mt-5 mb-4 pb-1 fs-3 border-bottom border-primary border-2"
+          >
             {{ page.video-title }}
           </p>
         </div>
-        <p class='mb-0'>
-          {{ page.video-description }}
-        </p>
+        <p class="mb-0">{{ page.video-description }}</p>
       </div>
-      <div class='col-12 col-md-6'>
-        <div class='featured-video ratio ratio-16x9 my-5 border border-primary border-3'>
-          <iframe src='https://www.youtube-nocookie.com/embed/Sne4eb4xemU?si=XCrDNcbkCGhg-50s'
-            title='YouTube video player' frameborder='0'
-            allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
-            referrerpolicy='strict-origin-when-cross-origin' allowfullscreen></iframe>
+      <div class="col-12 col-md-6">
+        <div
+          class="featured-video ratio ratio-16x9 my-5 border border-primary border-3"
+        >
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube-nocookie.com/embed/RwkKANFG61Q?si=KIztgdB6zwhlL8H6&rel=0"
+            title="YouTube video player"
+            frameborder="0"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
         </div>
       </div>
     </div>
   </div>
 </div>
-<div class='bg-primary text-center text-light'>
-  <div class='container-xxl gx-5'>
-    <div class='row pt-5'>
+<div class="bg-primary text-center text-light">
+  <div class="container-xxl gx-5">
+    <div class="row pt-5">
       {% for number in site.data.numbers %}
-      <div class='col-6 col-md-3'>
-        <i class='d-block fa fa-3x fa-{{ number.icon }}'></i>
-        <p class='d-block mt-2 mb-0'>
-          {{ number.title }}
-        </p>
-        <p class='d-block mt-2 mb-5 fs-3 fw-bold'>
-          {{ number.content }}
-        </p>
+      <div class="col-6 col-md-3">
+        <i class="d-block fa fa-3x fa-{{ number.icon }}"></i>
+        <p class="d-block mt-2 mb-0">{{ number.title }}</p>
+        <p class="d-block mt-2 mb-5 fs-3 fw-bold">{{ number.content }}</p>
       </div>
       {% endfor %}
     </div>
