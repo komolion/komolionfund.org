@@ -12,6 +12,8 @@ photos:
     alt: Initiates
   - src: /assets/images/projects/page_photos/combating_fgm/reson_speaking.jpg
     alt: Reson speaking
+video: https://www.youtube-nocookie.com/embed/Sne4eb4xemU?si=kw4g3_1sq3kIMEUY&rel=0
+video-position: above
 ---
 
 One of the primary reasons we founded the Komolion Human Development Fund was to combat Female Genital Mutilation (FGM), a practice that was extremely common in Komolion and the surrounding communities. The steps we have taken over the past two decades to confront FGM, such as community education and alternative rite of passage ceremonies, have proven quite successful. As of 2026, there have been no reported cases of FGM being practiced in the Komolion community, and a dramatic decrease in the practice in surrounding communities. Recent interviews with community members suggest a negative view of the practice among both men and women. Many claim that FGM is generally no longer seen as a prerequisite for a woman to be eligible for marriage.
